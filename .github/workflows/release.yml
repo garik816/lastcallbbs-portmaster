@@ -1,0 +1,27 @@
+name: Перевірка та збірка порту
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Перевірка оболонки
+        run: |
+          bash -n 'Last Call BBS.sh'
+          bash -n lastcallbbs/diagnose.bash
+      - name: Тести встановлення
+        run: python3 -m unittest discover -s tests -v
+      - name: Збірка пакета
+        run: python3 tools/build_release.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LastCallBBS-PortMaster
+          path: dist/
