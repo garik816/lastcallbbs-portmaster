@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> Development has moved to [RG353V-PortMaster](https://github.com/garik816/portmaster-rg353v-addons/tree/main/ports/lastcallbbs).
+> This repository is retained for historical commits and existing releases. Use the unified repository for new development, issues and builds.
+
 # Last Call BBS для PortMaster
 
 Версія **0.3.0**. Порт використовує Linux-версію GOG, ARM64 Mono та SDL2 із прошивки. Після підготовки файлів підключення до мережі для запуску не потрібне.
