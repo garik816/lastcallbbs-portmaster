@@ -1,0 +1,17 @@
+/dist/
+__pycache__/
+*.pyc
+/lastcallbbs/.gog/
+/lastcallbbs/.launch.lock
+/lastcallbbs/log.txt
+/lastcallbbs/gogdata/
+/lastcallbbs/run*/
+/lastcallbbs/gamedata/*
+!/lastcallbbs/gamedata/README.txt
+/lastcallbbs/installers/*
+!/lastcallbbs/installers/README.txt
+/lastcallbbs/savedata/*
+!/lastcallbbs/savedata/README.txt
+/lastcallbbs/last*call*bbs*.sh
+*.squashfs
+*.ppm

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+    <game>
+        <path>./Last Call BBS.sh</path>
+        <name>Last Call BBS</name>
+        <desc>Збірка головоломок Zachtronics для вигаданого комп’ютера Z5 Powerlance.</desc>
+        <image>./lastcallbbs/cover.png</image>
+        <releasedate>20220803T000000</releasedate>
+        <developer>Zachtronics</developer>
+        <publisher>Zachtronics</publisher>
+        <genre>Головоломка</genre>
+    </game>
+</gameList>

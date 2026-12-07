@@ -1,0 +1,18 @@
+{
+    "version": 2,
+    "name": "lastcallbbs.zip",
+    "items": ["Last Call BBS.sh", "lastcallbbs/"],
+    "items_opt": null,
+    "attr": {
+        "title": "Last Call BBS",
+        "desc": "Збірка головоломок Zachtronics для вигаданого комп’ютера Z5 Powerlance.",
+        "inst": "Скопіюйте Linux-інсталятор GOG (.sh) до ports/lastcallbbs/ або файли встановленої Linux-версії до gamedata/.",
+        "genres": ["puzzle", "simulation"],
+        "porter": ["garik816"],
+        "image": {},
+        "rtr": false,
+        "runtime": ["mono-6.12.0.122-aarch64.squashfs"],
+        "reqs": ["analog_1"],
+        "arch": ["aarch64"]
+    }
+}
